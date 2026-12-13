@@ -1,6 +1,6 @@
 {
  "hour": "20261213-1800",
- "source": "20261213-1802",
+ "source": "20261213-1806",
  "rows": [
   {
    "rank": 1,
@@ -31,7 +31,7 @@
   },
   {
    "rank": 4,
-   "past": 5,
+   "past": 4,
    "id": "603712834",
    "name": "With",
    "artists": [
@@ -40,7 +40,7 @@
   },
   {
    "rank": 5,
-   "past": 4,
+   "past": 5,
    "id": "603382333",
    "name": "NEON",
    "artists": [
@@ -68,20 +68,20 @@
   },
   {
    "rank": 8,
-   "past": 8,
-   "id": "36985781",
-   "name": "생각을 멈추다 보면",
-   "artists": [
-    "최유리"
-   ]
-  },
-  {
-   "rank": 9,
    "past": 9,
    "id": "603712835",
    "name": "백화요란 (Inside Out)",
    "artists": [
     "RESCENE (리센느)"
+   ]
+  },
+  {
+   "rank": 9,
+   "past": 8,
+   "id": "36985781",
+   "name": "생각을 멈추다 보면",
+   "artists": [
+    "최유리"
    ]
   },
   {
@@ -105,20 +105,20 @@
   {
    "rank": 12,
    "past": 13,
-   "id": "602024048",
-   "name": "갑자기",
-   "artists": [
-    "아이오아이 (I.O.I)"
-   ]
-  },
-  {
-   "rank": 13,
-   "past": 12,
    "id": "604165914",
    "name": "Love is Blind (Feat. Jung Kook of BTS)",
    "artists": [
     "코드 쿤스트 (CODE KUNST)",
     "정국"
+   ]
+  },
+  {
+   "rank": 13,
+   "past": 12,
+   "id": "602024048",
+   "name": "갑자기",
+   "artists": [
+    "아이오아이 (I.O.I)"
    ]
   },
   {
@@ -150,7 +150,7 @@
   },
   {
    "rank": 17,
-   "past": 18,
+   "past": 17,
    "id": "603448999",
    "name": "Looks Can Kill",
    "artists": [
@@ -159,7 +159,7 @@
   },
   {
    "rank": 18,
-   "past": 17,
+   "past": 18,
    "id": "604028779",
    "name": "기립 (GiiiRIP)",
    "artists": [
@@ -232,15 +232,6 @@
   {
    "rank": 26,
    "past": 27,
-   "id": "4352438",
-   "name": "첫 눈",
-   "artists": [
-    "EXO"
-   ]
-  },
-  {
-   "rank": 27,
-   "past": 26,
    "id": "4446485",
    "name": "너의 모든 순간",
    "artists": [
@@ -248,8 +239,17 @@
    ]
   },
   {
+   "rank": 27,
+   "past": 26,
+   "id": "4352438",
+   "name": "첫 눈",
+   "artists": [
+    "EXO"
+   ]
+  },
+  {
    "rank": 28,
-   "past": 29,
+   "past": 28,
    "id": "36730261",
    "name": "사랑하게 될 거야",
    "artists": [
@@ -259,19 +259,19 @@
   {
    "rank": 29,
    "past": 30,
-   "id": "601879407",
-   "name": "Heavy Serenade",
-   "artists": [
-    "NMIXX"
-   ]
-  },
-  {
-   "rank": 30,
-   "past": 28,
    "id": "601479669",
    "name": "캐치 캐치",
    "artists": [
     "YENA (최예나)"
+   ]
+  },
+  {
+   "rank": 30,
+   "past": 29,
+   "id": "601879407",
+   "name": "Heavy Serenade",
+   "artists": [
+    "NMIXX"
    ]
   },
   {
@@ -294,15 +294,6 @@
   },
   {
    "rank": 33,
-   "past": 37,
-   "id": "34061322",
-   "name": "사랑은 늘 도망가",
-   "artists": [
-    "임영웅"
-   ]
-  },
-  {
-   "rank": 34,
    "past": 34,
    "id": "602115220",
    "name": "LEMONADE",
@@ -311,8 +302,8 @@
    ]
   },
   {
-   "rank": 35,
-   "past": 38,
+   "rank": 34,
+   "past": 35,
    "id": "601332163",
    "name": "RUDE!",
    "artists": [
@@ -320,26 +311,17 @@
    ]
   },
   {
-   "rank": 36,
+   "rank": 35,
    "past": 33,
-   "id": "600299706",
-   "name": "타임캡슐",
+   "id": "34061322",
+   "name": "사랑은 늘 도망가",
    "artists": [
-    "다비치"
+    "임영웅"
    ]
   },
   {
-   "rank": 37,
-   "past": 36,
-   "id": "37473973",
-   "name": "Popcorn",
-   "artists": [
-    "도경수(D.O.)"
-   ]
-  },
-  {
-   "rank": 38,
-   "past": 35,
+   "rank": 36,
+   "past": 38,
    "id": "39504779",
    "name": "0+0",
    "artists": [
@@ -347,25 +329,16 @@
    ]
   },
   {
-   "rank": 39,
-   "past": 39,
-   "id": "38242510",
-   "name": "HOME SWEET HOME (feat. 태양, 대성)",
-   "artists": [
-    "G-DRAGON"
-   ]
-  },
-  {
-   "rank": 40,
+   "rank": 37,
    "past": 42,
-   "id": "33411344",
-   "name": "봄 내음보다 너를",
+   "id": "37928383",
+   "name": "Pinball",
    "artists": [
-    "김나영"
+    "RESCENE (리센느)"
    ]
   },
   {
-   "rank": 41,
+   "rank": 38,
    "past": 41,
    "id": "38733032",
    "name": "어제보다 슬픈 오늘",
@@ -374,26 +347,44 @@
    ]
   },
   {
-   "rank": 42,
-   "past": 40,
-   "id": "37928383",
-   "name": "Pinball",
+   "rank": 39,
+   "past": 37,
+   "id": "37473973",
+   "name": "Popcorn",
    "artists": [
-    "RESCENE (리센느)"
+    "도경수(D.O.)"
+   ]
+  },
+  {
+   "rank": 40,
+   "past": 36,
+   "id": "600299706",
+   "name": "타임캡슐",
+   "artists": [
+    "다비치"
+   ]
+  },
+  {
+   "rank": 41,
+   "past": 40,
+   "id": "33411344",
+   "name": "봄 내음보다 너를",
+   "artists": [
+    "김나영"
+   ]
+  },
+  {
+   "rank": 42,
+   "past": 39,
+   "id": "38242510",
+   "name": "HOME SWEET HOME (feat. 태양, 대성)",
+   "artists": [
+    "G-DRAGON"
    ]
   },
   {
    "rank": 43,
-   "past": 45,
-   "id": "602839323",
-   "name": "BiiiG",
-   "artists": [
-    "BIGBANG (빅뱅)"
-   ]
-  },
-  {
-   "rank": 44,
-   "past": 43,
+   "past": 44,
    "id": "600243411",
    "name": "Blue Valentine",
    "artists": [
@@ -401,17 +392,17 @@
    ]
   },
   {
-   "rank": 45,
-   "past": 47,
-   "id": "600791038",
-   "name": "이 밤을 빌려 말해요",
+   "rank": 44,
+   "past": 43,
+   "id": "602839323",
+   "name": "BiiiG",
    "artists": [
-    "PLAVE"
+    "BIGBANG (빅뱅)"
    ]
   },
   {
-   "rank": 46,
-   "past": 44,
+   "rank": 45,
+   "past": 46,
    "id": "603712833",
    "name": "Finest Thing",
    "artists": [
@@ -419,12 +410,21 @@
    ]
   },
   {
-   "rank": 47,
-   "past": 49,
-   "id": "37228861",
-   "name": "천상연",
+   "rank": 46,
+   "past": 45,
+   "id": "600791038",
+   "name": "이 밤을 빌려 말해요",
    "artists": [
-    "이창섭"
+    "PLAVE"
+   ]
+  },
+  {
+   "rank": 47,
+   "past": 50,
+   "id": "603712836",
+   "name": "MEME",
+   "artists": [
+    "RESCENE (리센느)"
    ]
   },
   {
@@ -438,25 +438,16 @@
   },
   {
    "rank": 49,
-   "past": 46,
-   "id": "601719413",
-   "name": "소문의 낙원",
+   "past": 47,
+   "id": "37228861",
+   "name": "천상연",
    "artists": [
-    "AKMU (악뮤)"
+    "이창섭"
    ]
   },
   {
    "rank": 50,
-   "past": 58,
-   "id": "603712836",
-   "name": "MEME",
-   "artists": [
-    "RESCENE (리센느)"
-   ]
-  },
-  {
-   "rank": 51,
-   "past": 50,
+   "past": 51,
    "id": "36617841",
    "name": "Seven (feat. Latto) - Clean Ver.",
    "artists": [
@@ -464,7 +455,43 @@
    ]
   },
   {
+   "rank": 51,
+   "past": 54,
+   "id": "30962526",
+   "name": "모든 날, 모든 순간 (Every day, Every Moment)",
+   "artists": [
+    "폴킴"
+   ]
+  },
+  {
    "rank": 52,
+   "past": 49,
+   "id": "601719413",
+   "name": "소문의 낙원",
+   "artists": [
+    "AKMU (악뮤)"
+   ]
+  },
+  {
+   "rank": 53,
+   "past": 59,
+   "id": "34908740",
+   "name": "우리들의 블루스",
+   "artists": [
+    "임영웅"
+   ]
+  },
+  {
+   "rank": 54,
+   "past": 58,
+   "id": "30244931",
+   "name": "봄날",
+   "artists": [
+    "방탄소년단"
+   ]
+  },
+  {
+   "rank": 55,
    "past": 52,
    "id": "602951446",
    "name": "또또",
@@ -473,26 +500,8 @@
    ]
   },
   {
-   "rank": 53,
-   "past": 56,
-   "id": "14776",
-   "name": "All I Want for Christmas Is You",
-   "artists": [
-    "Mariah Carey"
-   ]
-  },
-  {
-   "rank": 54,
-   "past": 53,
-   "id": "30962526",
-   "name": "모든 날, 모든 순간 (Every day, Every Moment)",
-   "artists": [
-    "폴킴"
-   ]
-  },
-  {
-   "rank": 55,
-   "past": 57,
+   "rank": 56,
+   "past": 55,
    "id": "38429074",
    "name": "모르시나요(PROD.로코베리)",
    "artists": [
@@ -500,53 +509,17 @@
    ]
   },
   {
-   "rank": 56,
-   "past": 61,
-   "id": "34360855",
-   "name": "눈이 오잖아(Feat.헤이즈)",
-   "artists": [
-    "이무진"
-   ]
-  },
-  {
    "rank": 57,
-   "past": 55,
-   "id": "603712837",
-   "name": "Dragon",
+   "past": 53,
+   "id": "14776",
+   "name": "All I Want for Christmas Is You",
    "artists": [
-    "RESCENE (리센느)"
+    "Mariah Carey"
    ]
   },
   {
    "rank": 58,
-   "past": 51,
-   "id": "30244931",
-   "name": "봄날",
-   "artists": [
-    "방탄소년단"
-   ]
-  },
-  {
-   "rank": 59,
-   "past": 54,
-   "id": "34908740",
-   "name": "우리들의 블루스",
-   "artists": [
-    "임영웅"
-   ]
-  },
-  {
-   "rank": 60,
-   "past": 71,
-   "id": "38300904",
-   "name": "toxic till the end",
-   "artists": [
-    "로제 (ROSÉ)"
-   ]
-  },
-  {
-   "rank": 61,
-   "past": 59,
+   "past": 61,
    "id": "601555642",
    "name": "SWIM",
    "artists": [
@@ -554,26 +527,17 @@
    ]
   },
   {
-   "rank": 62,
-   "past": 63,
-   "id": "37390939",
-   "name": "소나기",
+   "rank": 59,
+   "past": 57,
+   "id": "603712837",
+   "name": "Dragon",
    "artists": [
-    "이클립스 (ECLIPSE)"
+    "RESCENE (리센느)"
    ]
   },
   {
-   "rank": 63,
-   "past": 68,
-   "id": "38071559",
-   "name": "청춘만화",
-   "artists": [
-    "이무진"
-   ]
-  },
-  {
-   "rank": 64,
-   "past": 62,
+   "rank": 60,
+   "past": 64,
    "id": "32872978",
    "name": "Dynamite",
    "artists": [
@@ -581,35 +545,17 @@
    ]
   },
   {
-   "rank": 65,
-   "past": 60,
-   "id": "39307948",
-   "name": "멸종위기사랑",
+   "rank": 61,
+   "past": 56,
+   "id": "34360855",
+   "name": "눈이 오잖아(Feat.헤이즈)",
    "artists": [
-    "이찬혁"
+    "이무진"
    ]
   },
   {
-   "rank": 66,
-   "past": 65,
-   "id": "603339939",
-   "name": "Star Trace",
-   "artists": [
-    "PLAVE"
-   ]
-  },
-  {
-   "rank": 67,
-   "past": 64,
-   "id": "39765727",
-   "name": "순간을 영원처럼",
-   "artists": [
-    "임영웅"
-   ]
-  },
-  {
-   "rank": 68,
-   "past": 70,
+   "rank": 62,
+   "past": 68,
    "id": "31666417",
    "name": "주저하는 연인들을 위해",
    "artists": [
@@ -617,52 +563,52 @@
    ]
   },
   {
-   "rank": 69,
-   "past": 73,
-   "id": "602939768",
-   "name": "노스탈지아",
+   "rank": 63,
+   "past": 60,
+   "id": "38300904",
+   "name": "toxic till the end",
    "artists": [
-    "BIG Naughty (서동현)"
+    "로제 (ROSÉ)"
    ]
   },
   {
-   "rank": 70,
+   "rank": 64,
+   "past": 63,
+   "id": "38071559",
+   "name": "청춘만화",
+   "artists": [
+    "이무진"
+   ]
+  },
+  {
+   "rank": 65,
+   "past": 62,
+   "id": "37390939",
+   "name": "소나기",
+   "artists": [
+    "이클립스 (ECLIPSE)"
+   ]
+  },
+  {
+   "rank": 66,
+   "past": 65,
+   "id": "39307948",
+   "name": "멸종위기사랑",
+   "artists": [
+    "이찬혁"
+   ]
+  },
+  {
+   "rank": 67,
    "past": 66,
-   "id": "601013499",
-   "name": "404 (New Era)",
+   "id": "603339939",
+   "name": "Star Trace",
    "artists": [
-    "KiiiKiii (키키)"
+    "PLAVE"
    ]
   },
   {
-   "rank": 71,
-   "past": 75,
-   "id": "31927275",
-   "name": "한 페이지가 될 수 있게",
-   "artists": [
-    "DAY6 (데이식스)"
-   ]
-  },
-  {
-   "rank": 72,
-   "past": 69,
-   "id": "38626852",
-   "name": "너에게 닿기를",
-   "artists": [
-    "10CM"
-   ]
-  },
-  {
-   "rank": 73,
-   "past": 67,
-   "id": "601237102",
-   "name": "BANG BANG",
-   "artists": [
-    "IVE (아이브)"
-   ]
-  },
-  {
-   "rank": 74,
+   "rank": 68,
    "past": 74,
    "id": "33241003",
    "name": "그대 작은 나의 세상이 되어",
@@ -671,17 +617,44 @@
    ]
   },
   {
-   "rank": 75,
-   "past": 78,
-   "id": "37145732",
-   "name": "Love wins all",
+   "rank": 69,
+   "past": 67,
+   "id": "39765727",
+   "name": "순간을 영원처럼",
    "artists": [
-    "아이유"
+    "임영웅"
    ]
   },
   {
-   "rank": 76,
-   "past": 72,
+   "rank": 70,
+   "past": 70,
+   "id": "601013499",
+   "name": "404 (New Era)",
+   "artists": [
+    "KiiiKiii (키키)"
+   ]
+  },
+  {
+   "rank": 71,
+   "past": 69,
+   "id": "602939768",
+   "name": "노스탈지아",
+   "artists": [
+    "BIG Naughty (서동현)"
+   ]
+  },
+  {
+   "rank": 72,
+   "past": 71,
+   "id": "31927275",
+   "name": "한 페이지가 될 수 있게",
+   "artists": [
+    "DAY6 (데이식스)"
+   ]
+  },
+  {
+   "rank": 73,
+   "past": 76,
    "id": "603801191",
    "name": "Angel Bite",
    "artists": [
@@ -689,7 +662,7 @@
    ]
   },
   {
-   "rank": 77,
+   "rank": 74,
    "past": 77,
    "id": "36382580",
    "name": "헤어지자 말해요",
@@ -698,12 +671,39 @@
    ]
   },
   {
-   "rank": 78,
-   "past": 80,
-   "id": "38123338",
-   "name": "나는 반딧불",
+   "rank": 75,
+   "past": 72,
+   "id": "38626852",
+   "name": "너에게 닿기를",
    "artists": [
-    "황가람"
+    "10CM"
+   ]
+  },
+  {
+   "rank": 76,
+   "past": 73,
+   "id": "601237102",
+   "name": "BANG BANG",
+   "artists": [
+    "IVE (아이브)"
+   ]
+  },
+  {
+   "rank": 77,
+   "past": 85,
+   "id": "37375706",
+   "name": "청혼하지 않을 이유를 못 찾았어",
+   "artists": [
+    "이무진"
+   ]
+  },
+  {
+   "rank": 78,
+   "past": 75,
+   "id": "37145732",
+   "name": "Love wins all",
+   "artists": [
+    "아이유"
    ]
   },
   {
@@ -717,61 +717,16 @@
   },
   {
    "rank": 80,
-   "past": 81,
-   "id": "603175883",
-   "name": "CRASH",
+   "past": 78,
+   "id": "38123338",
+   "name": "나는 반딧불",
    "artists": [
-    "ALLDAY PROJECT"
+    "황가람"
    ]
   },
   {
    "rank": 81,
-   "past": 83,
-   "id": "37140709",
-   "name": "첫 만남은 계획대로 되지 않아",
-   "artists": [
-    "TWS (투어스)"
-   ]
-  },
-  {
-   "rank": 82,
-   "past": 85,
-   "id": "30232719",
-   "name": "예뻤어",
-   "artists": [
-    "DAY6 (데이식스)"
-   ]
-  },
-  {
-   "rank": 83,
-   "past": 89,
-   "id": "602313594",
-   "name": "Lemon Tang",
-   "artists": [
-    "Hearts2Hearts (하츠투하츠)"
-   ]
-  },
-  {
-   "rank": 84,
-   "past": 84,
-   "id": "602951447",
-   "name": "부디 행복해질 것",
-   "artists": [
-    "임영웅"
-   ]
-  },
-  {
-   "rank": 85,
-   "past": 82,
-   "id": "37375706",
-   "name": "청혼하지 않을 이유를 못 찾았어",
-   "artists": [
-    "이무진"
-   ]
-  },
-  {
-   "rank": 86,
-   "past": 87,
+   "past": 86,
    "id": "34657844",
    "name": "사랑인가 봐",
    "artists": [
@@ -779,8 +734,44 @@
    ]
   },
   {
-   "rank": 87,
-   "past": 93,
+   "rank": 82,
+   "past": 83,
+   "id": "602313594",
+   "name": "Lemon Tang",
+   "artists": [
+    "Hearts2Hearts (하츠투하츠)"
+   ]
+  },
+  {
+   "rank": 83,
+   "past": 81,
+   "id": "37140709",
+   "name": "첫 만남은 계획대로 되지 않아",
+   "artists": [
+    "TWS (투어스)"
+   ]
+  },
+  {
+   "rank": 84,
+   "past": 88,
+   "id": "603052340",
+   "name": "Dear my crazy soulmate",
+   "artists": [
+    "아이유"
+   ]
+  },
+  {
+   "rank": 85,
+   "past": 80,
+   "id": "603175883",
+   "name": "CRASH",
+   "artists": [
+    "ALLDAY PROJECT"
+   ]
+  },
+  {
+   "rank": 86,
+   "past": 87,
    "id": "33496587",
    "name": "다정히 내 이름을 부르면",
    "artists": [
@@ -789,17 +780,26 @@
    ]
   },
   {
-   "rank": 88,
-   "past": 76,
-   "id": "603052340",
-   "name": "Dear my crazy soulmate",
+   "rank": 87,
+   "past": 82,
+   "id": "30232719",
+   "name": "예뻤어",
    "artists": [
-    "아이유"
+    "DAY6 (데이식스)"
+   ]
+  },
+  {
+   "rank": 88,
+   "past": 84,
+   "id": "602951447",
+   "name": "부디 행복해질 것",
+   "artists": [
+    "임영웅"
    ]
   },
   {
    "rank": 89,
-   "past": 88,
+   "past": 89,
    "id": "37323944",
    "name": "HAPPY",
    "artists": [
@@ -808,11 +808,11 @@
   },
   {
    "rank": 90,
-   "past": 86,
-   "id": "39298775",
-   "name": "뛰어(JUMP)",
+   "past": 94,
+   "id": "38426197",
+   "name": "오늘만 I LOVE YOU",
    "artists": [
-    "BLACKPINK"
+    "BOYNEXTDOOR"
    ]
   },
   {
@@ -827,6 +827,33 @@
   {
    "rank": 92,
    "past": 90,
+   "id": "39298775",
+   "name": "뛰어(JUMP)",
+   "artists": [
+    "BLACKPINK"
+   ]
+  },
+  {
+   "rank": 93,
+   "past": 96,
+   "id": "603813508",
+   "name": "REBELS",
+   "artists": [
+    "이세계아이돌 (ISEGYE IDOL)"
+   ]
+  },
+  {
+   "rank": 94,
+   "past": 93,
+   "id": "602732384",
+   "name": "Pop Off Pop Off",
+   "artists": [
+    "KiiiKiii (키키)"
+   ]
+  },
+  {
+   "rank": 95,
+   "past": 92,
    "id": "39166708",
    "name": "Golden",
    "artists": [
@@ -838,26 +865,8 @@
    ]
   },
   {
-   "rank": 93,
-   "past": 96,
-   "id": "602732384",
-   "name": "Pop Off Pop Off",
-   "artists": [
-    "KiiiKiii (키키)"
-   ]
-  },
-  {
-   "rank": 94,
+   "rank": 96,
    "past": 95,
-   "id": "38426197",
-   "name": "오늘만 I LOVE YOU",
-   "artists": [
-    "BOYNEXTDOOR"
-   ]
-  },
-  {
-   "rank": 95,
-   "past": 92,
    "id": "37323943",
    "name": "Welcome to the Show",
    "artists": [
@@ -865,17 +874,8 @@
    ]
   },
   {
-   "rank": 96,
-   "past": 94,
-   "id": "603813508",
-   "name": "REBELS",
-   "artists": [
-    "이세계아이돌 (ISEGYE IDOL)"
-   ]
-  },
-  {
    "rank": 97,
-   "past": 98,
+   "past": 97,
    "id": "38120327",
    "name": "APT.",
    "artists": [
@@ -885,15 +885,6 @@
   },
   {
    "rank": 98,
-   "past": 97,
-   "id": "38629386",
-   "name": "like JENNIE",
-   "artists": [
-    "제니 (JENNIE)"
-   ]
-  },
-  {
-   "rank": 99,
    "past": 99,
    "id": "37901626",
    "name": "Die With A Smile",
@@ -903,8 +894,17 @@
    ]
   },
   {
+   "rank": 99,
+   "past": 98,
+   "id": "38629386",
+   "name": "like JENNIE",
+   "artists": [
+    "제니 (JENNIE)"
+   ]
+  },
+  {
    "rank": 100,
-   "past": 103,
+   "past": 100,
    "id": "602940179",
    "name": "Skibidi",
    "artists": [
