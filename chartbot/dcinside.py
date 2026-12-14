@@ -311,7 +311,9 @@ class DcUploader:
                 up.on("pageerror", lambda e: msgs.append("pageerror: " + str(e)[:200]))
                 up.on("response", lambda r: msgs.append(f"http {r.status} {r.url[:120]} body={self._body(r)}") if "upimg_file" in r.url else None)
                 up.on("requestfailed", lambda r: msgs.append("requestfailed: " + r.url[:120]))
-                up.wait_for_load_state("domcontentloaded")
+                up.wait_for_load_state("load")
+                # 디시가 팝업 위젯(fileupload)을 늦게 초기화하도록 바뀌어서, 준비될 때까지 기다린다
+                up.wait_for_function("() => { try { return !!(window.$ && $('#fileupload').length && $('#fileupload').fileupload('option')); } catch (e) { return false; } }", timeout=20000)
                 up.evaluate("() => { $('#fileupload').fileupload('option', 'xhrFields', {withCredentials: true}); }")  # 교차 도메인 업로드에 로그인 쿠키를 싣는다
                 up.evaluate("""() => { const f = $('#fileupload');
                     f.on('fileuploaddone fileuploadfail fileuploadalways', function (e, d) {
