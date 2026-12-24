@@ -217,7 +217,12 @@ class Own:
         a = self.top100(now, {})
         if not a:
             return None
-        b = self.users(now, {})
+        try:
+            b = self.users(now, {})
+        except Exception as e:
+            # 멜론이 안 받아져서 이용자수를 못 만들면 예외로 글 전체가 막히지 않게, 없는 것으로 보고 +16분부터는 순위표만 올린다
+            log.warning("이용자수 추이를 못 만듦: %s", str(e)[:80])
+            b = None
         if not b and now.minute < 16:
             return None
         title = f"[{now:%H}:00] 멜론 탑100 순위표 / 이용자수 추이"
