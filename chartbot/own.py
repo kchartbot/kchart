@@ -178,6 +178,8 @@ class Own:
         if state.get("own_top100") == stamp:
             return None
         try:
+            if getattr(self, "forced", False):
+                raise RuntimeError("시각 지정 게시: 기록된 순위 사용")
             hour, rows = self.web_top100()
         except Exception as e:
             # 멜론 페이지가 계속 안 받아지면(정시 +8분 이후) 기록해 둔 정시 순위로 대신 만든다 (앨범 이미지는 빠짐)
@@ -218,6 +220,8 @@ class Own:
         if not a:
             return None
         try:
+            if getattr(self, "forced", False):
+                raise RuntimeError("시각 지정 게시: 이용자수 생략")
             b = self.users(now, {})
         except Exception as e:
             # 멜론이 안 받아져서 이용자수를 못 만들면 예외로 글 전체가 막히지 않게, 없는 것으로 보고 +16분부터는 순위표만 올린다
@@ -465,6 +469,25 @@ class Own:
         return {"key": key, "stamp": stamp, "title": title, "body": body, "png": png}
 
     def jobs(self, now, state, enabled=None):
+        at = _os.environ.get("OWN_AT", "").strip()
+        if at:
+            # 밀린 글 수동 게시: OWN_AT="20,21" 처럼 오늘(한국시간) 시각을 지정하면 그 시각의 기록된 순위로 순위표 글만 만든다
+            self.forced = True
+            done = self.__dict__.setdefault("_at_done", set())
+            for h in [x for x in at.split(",") if x.strip().isdigit()]:
+                n = now.replace(hour=int(h), minute=30, second=0, microsecond=0)
+                if n in done:
+                    continue
+                self.now = n
+                try:
+                    j = self.combo(n, {})
+                except Exception:
+                    log.exception("own 지정 시각 차트 준비 실패")
+                    continue
+                done.add(n)
+                if j:
+                    yield j
+            return
         self.now = now
         fns = (("own_combo", lambda: self.combo(now, state)), ("own_predict", lambda: self.predict(now, state)),
                ("own_hot5", lambda: self.five(now, state, "hot")), ("own_melon5", lambda: self.five(now, state, "mel")),
