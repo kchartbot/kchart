@@ -1,6 +1,6 @@
 {
  "hour": "20261225-2100",
- "source": "20261225-2101",
+ "source": "20261225-2102",
  "rows": [
   {
    "rank": 1,
@@ -49,15 +49,6 @@
   },
   {
    "rank": 6,
-   "past": 6,
-   "id": "5475060",
-   "name": "Santa Tell Me",
-   "artists": [
-    "Ariana Grande"
-   ]
-  },
-  {
-   "rank": 7,
    "past": 7,
    "id": "603712834",
    "name": "With",
@@ -66,8 +57,17 @@
    ]
   },
   {
+   "rank": 7,
+   "past": 6,
+   "id": "5475060",
+   "name": "Santa Tell Me",
+   "artists": [
+    "Ariana Grande"
+   ]
+  },
+  {
    "rank": 8,
-   "past": 9,
+   "past": 8,
    "id": "1489805",
    "name": "Must Have Love",
    "artists": [
@@ -77,7 +77,7 @@
   },
   {
    "rank": 9,
-   "past": 8,
+   "past": 9,
    "id": "603382333",
    "name": "NEON",
    "artists": [
@@ -128,15 +128,15 @@
   {
    "rank": 14,
    "past": 16,
-   "id": "32156032",
-   "name": "Last Christmas",
+   "id": "603712835",
+   "name": "백화요란 (Inside Out)",
    "artists": [
-    "WHAM!"
+    "RESCENE (리센느)"
    ]
   },
   {
    "rank": 15,
-   "past": 18,
+   "past": 15,
    "id": "604165914",
    "name": "Love is Blind (Feat. Jung Kook of BTS)",
    "artists": [
@@ -146,16 +146,7 @@
   },
   {
    "rank": 16,
-   "past": 15,
-   "id": "603712835",
-   "name": "백화요란 (Inside Out)",
-   "artists": [
-    "RESCENE (리센느)"
-   ]
-  },
-  {
-   "rank": 17,
-   "past": 14,
+   "past": 17,
    "id": "602862199",
    "name": "퇴사할게여 (Narr. 기안84)",
    "artists": [
@@ -163,16 +154,16 @@
    ]
   },
   {
-   "rank": 18,
-   "past": 20,
-   "id": "39231685",
-   "name": "Deja Vu",
+   "rank": 17,
+   "past": 14,
+   "id": "32156032",
+   "name": "Last Christmas",
    "artists": [
-    "RESCENE (리센느)"
+    "WHAM!"
    ]
   },
   {
-   "rank": 19,
+   "rank": 18,
    "past": 19,
    "id": "36985781",
    "name": "생각을 멈추다 보면",
@@ -181,8 +172,8 @@
    ]
   },
   {
-   "rank": 20,
-   "past": 21,
+   "rank": 19,
+   "past": 20,
    "id": "30717645",
    "name": "Snowman",
    "artists": [
@@ -190,8 +181,17 @@
    ]
   },
   {
+   "rank": 20,
+   "past": 18,
+   "id": "39231685",
+   "name": "Deja Vu",
+   "artists": [
+    "RESCENE (리센느)"
+   ]
+  },
+  {
    "rank": 21,
-   "past": 22,
+   "past": 21,
    "id": "602450078",
    "name": "Pretty Girl",
    "artists": [
@@ -200,7 +200,7 @@
   },
   {
    "rank": 22,
-   "past": 23,
+   "past": 22,
    "id": "5493429",
    "name": "Text Me Merry Christmas (Feat. Kristen Bell)",
    "artists": [
@@ -209,16 +209,7 @@
   },
   {
    "rank": 23,
-   "past": 26,
-   "id": "32160237",
-   "name": "Make It To Christmas",
-   "artists": [
-    "Alessia Cara"
-   ]
-  },
-  {
-   "rank": 24,
-   "past": 17,
+   "past": 24,
    "id": "36397952",
    "name": "Drowning",
    "artists": [
@@ -226,17 +217,26 @@
    ]
   },
   {
-   "rank": 25,
-   "past": 25,
-   "id": "602024048",
-   "name": "갑자기",
+   "rank": 24,
+   "past": 23,
+   "id": "32160237",
+   "name": "Make It To Christmas",
    "artists": [
-    "아이오아이 (I.O.I)"
+    "Alessia Cara"
+   ]
+  },
+  {
+   "rank": 25,
+   "past": 27,
+   "id": "602322595",
+   "name": "BAD",
+   "artists": [
+    "ATEEZ(에이티즈)"
    ]
   },
   {
    "rank": 26,
-   "past": 27,
+   "past": 26,
    "id": "601807965",
    "name": "REDRED",
    "artists": [
@@ -245,16 +245,16 @@
   },
   {
    "rank": 27,
-   "past": 28,
-   "id": "602322595",
-   "name": "BAD",
+   "past": 25,
+   "id": "602024048",
+   "name": "갑자기",
    "artists": [
-    "ATEEZ(에이티즈)"
+    "아이오아이 (I.O.I)"
    ]
   },
   {
    "rank": 28,
-   "past": 34,
+   "past": 28,
    "id": "34061322",
    "name": "사랑은 늘 도망가",
    "artists": [
@@ -263,7 +263,7 @@
   },
   {
    "rank": 29,
-   "past": 31,
+   "past": 29,
    "id": "601879407",
    "name": "Heavy Serenade",
    "artists": [
@@ -272,7 +272,7 @@
   },
   {
    "rank": 30,
-   "past": 32,
+   "past": 30,
    "id": "34360855",
    "name": "눈이 오잖아(Feat.헤이즈)",
    "artists": [
@@ -281,7 +281,16 @@
   },
   {
    "rank": 31,
-   "past": 24,
+   "past": 34,
+   "id": "603448999",
+   "name": "Looks Can Kill",
+   "artists": [
+    "IVE (아이브)"
+   ]
+  },
+  {
+   "rank": 32,
+   "past": 31,
    "id": "604028779",
    "name": "기립 (GiiiRIP)",
    "artists": [
@@ -289,17 +298,8 @@
    ]
   },
   {
-   "rank": 32,
-   "past": 35,
-   "id": "601899271",
-   "name": "It′s Me",
-   "artists": [
-    "아일릿(ILLIT)"
-   ]
-  },
-  {
    "rank": 33,
-   "past": 37,
+   "past": 33,
    "id": "4365842",
    "name": "Last Christmas",
    "artists": [
@@ -308,16 +308,7 @@
   },
   {
    "rank": 34,
-   "past": 29,
-   "id": "603448999",
-   "name": "Looks Can Kill",
-   "artists": [
-    "IVE (아이브)"
-   ]
-  },
-  {
-   "rank": 35,
-   "past": 30,
+   "past": 35,
    "id": "602377105",
    "name": "만찬가",
    "artists": [
@@ -325,8 +316,8 @@
    ]
   },
   {
-   "rank": 36,
-   "past": 38,
+   "rank": 35,
+   "past": 36,
    "id": "601719493",
    "name": "Runaway",
    "artists": [
@@ -334,8 +325,8 @@
    ]
   },
   {
-   "rank": 37,
-   "past": 33,
+   "rank": 36,
+   "past": 37,
    "id": "601983813",
    "name": "외사랑 (feat. 최유리)",
    "artists": [
@@ -343,16 +334,16 @@
    ]
   },
   {
-   "rank": 38,
-   "past": 36,
-   "id": "600287375",
-   "name": "Good Goodbye",
+   "rank": 37,
+   "past": 32,
+   "id": "601899271",
+   "name": "It′s Me",
    "artists": [
-    "화사 (HWASA)"
+    "아일릿(ILLIT)"
    ]
   },
   {
-   "rank": 39,
+   "rank": 38,
    "past": 39,
    "id": "3614360",
    "name": "It's Beginning to Look a Lot like Christmas",
@@ -361,12 +352,21 @@
    ]
   },
   {
-   "rank": 40,
-   "past": 40,
-   "id": "32061975",
-   "name": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
+   "rank": 39,
+   "past": 51,
+   "id": "602951446",
+   "name": "또또",
    "artists": [
-    "AKMU (악뮤)"
+    "임영웅"
+   ]
+  },
+  {
+   "rank": 40,
+   "past": 46,
+   "id": "34908740",
+   "name": "우리들의 블루스",
+   "artists": [
+    "임영웅"
    ]
   },
   {
@@ -380,6 +380,60 @@
   },
   {
    "rank": 42,
+   "past": 57,
+   "id": "2511767",
+   "name": "로맨틱 겨울 (Feat. 김진호 Of SG워너비)",
+   "artists": [
+    "김진표"
+   ]
+  },
+  {
+   "rank": 43,
+   "past": 40,
+   "id": "32061975",
+   "name": "어떻게 이별까지 사랑하겠어, 널 사랑하는 거지",
+   "artists": [
+    "AKMU (악뮤)"
+   ]
+  },
+  {
+   "rank": 44,
+   "past": 47,
+   "id": "603538665",
+   "name": "삐그덕 (Feat. 아이유)",
+   "artists": [
+    "Crush"
+   ]
+  },
+  {
+   "rank": 45,
+   "past": 38,
+   "id": "600287375",
+   "name": "Good Goodbye",
+   "artists": [
+    "화사 (HWASA)"
+   ]
+  },
+  {
+   "rank": 46,
+   "past": 45,
+   "id": "30781482",
+   "name": "Merry & Happy",
+   "artists": [
+    "TWICE (트와이스)"
+   ]
+  },
+  {
+   "rank": 47,
+   "past": 49,
+   "id": "600607173",
+   "name": "하얀 그리움",
+   "artists": [
+    "프로미스나인"
+   ]
+  },
+  {
+   "rank": 48,
    "past": 42,
    "id": "601479669",
    "name": "캐치 캐치",
@@ -388,8 +442,17 @@
    ]
   },
   {
-   "rank": 43,
-   "past": 46,
+   "rank": 49,
+   "past": 61,
+   "id": "39765727",
+   "name": "순간을 영원처럼",
+   "artists": [
+    "임영웅"
+   ]
+  },
+  {
+   "rank": 50,
+   "past": 43,
    "id": "36730261",
    "name": "사랑하게 될 거야",
    "artists": [
@@ -397,8 +460,8 @@
    ]
   },
   {
-   "rank": 44,
-   "past": 45,
+   "rank": 51,
+   "past": 44,
    "id": "38104031",
    "name": "내게 사랑이 뭐냐고 물어본다면",
    "artists": [
@@ -406,35 +469,8 @@
    ]
   },
   {
-   "rank": 45,
-   "past": 44,
-   "id": "30781482",
-   "name": "Merry & Happy",
-   "artists": [
-    "TWICE (트와이스)"
-   ]
-  },
-  {
-   "rank": 46,
-   "past": 49,
-   "id": "34908740",
-   "name": "우리들의 블루스",
-   "artists": [
-    "임영웅"
-   ]
-  },
-  {
-   "rank": 47,
-   "past": 43,
-   "id": "603538665",
-   "name": "삐그덕 (Feat. 아이유)",
-   "artists": [
-    "Crush"
-   ]
-  },
-  {
-   "rank": 48,
-   "past": 47,
+   "rank": 52,
+   "past": 48,
    "id": "38160685",
    "name": "Santa, Can’t You Hear Me",
    "artists": [
@@ -443,43 +479,25 @@
    ]
   },
   {
-   "rank": 49,
-   "past": 51,
-   "id": "600607173",
-   "name": "하얀 그리움",
-   "artists": [
-    "프로미스나인"
-   ]
-  },
-  {
-   "rank": 50,
-   "past": 64,
-   "id": "37928383",
-   "name": "Pinball",
+   "rank": 53,
+   "past": 67,
+   "id": "603712833",
+   "name": "Finest Thing",
    "artists": [
     "RESCENE (리센느)"
    ]
   },
   {
-   "rank": 51,
-   "past": 56,
-   "id": "602951446",
-   "name": "또또",
+   "rank": 54,
+   "past": 58,
+   "id": "600243411",
+   "name": "Blue Valentine",
    "artists": [
-    "임영웅"
+    "NMIXX"
    ]
   },
   {
-   "rank": 52,
-   "past": 54,
-   "id": "38242510",
-   "name": "HOME SWEET HOME (feat. 태양, 대성)",
-   "artists": [
-    "G-DRAGON"
-   ]
-  },
-  {
-   "rank": 53,
+   "rank": 55,
    "past": 53,
    "id": "4354180",
    "name": "겨울 고백",
@@ -492,53 +510,35 @@
    ]
   },
   {
-   "rank": 54,
-   "past": 58,
-   "id": "601332163",
-   "name": "RUDE!",
-   "artists": [
-    "Hearts2Hearts (하츠투하츠)"
-   ]
-  },
-  {
-   "rank": 55,
-   "past": 52,
-   "id": "601719416",
-   "name": "기쁨, 슬픔, 아름다운 마음",
-   "artists": [
-    "AKMU (악뮤)"
-   ]
-  },
-  {
    "rank": 56,
    "past": 50,
-   "id": "38733032",
-   "name": "어제보다 슬픈 오늘",
+   "id": "37928383",
+   "name": "Pinball",
    "artists": [
-    "우디 (Woody)"
+    "RESCENE (리센느)"
    ]
   },
   {
    "rank": 57,
-   "past": 63,
-   "id": "2511767",
-   "name": "로맨틱 겨울 (Feat. 김진호 Of SG워너비)",
+   "past": 64,
+   "id": "600791038",
+   "name": "이 밤을 빌려 말해요",
    "artists": [
-    "김진표"
+    "PLAVE"
    ]
   },
   {
    "rank": 58,
-   "past": 59,
-   "id": "600243411",
-   "name": "Blue Valentine",
+   "past": 70,
+   "id": "36617841",
+   "name": "Seven (feat. Latto) - Clean Ver.",
    "artists": [
-    "NMIXX"
+    "정국"
    ]
   },
   {
    "rank": 59,
-   "past": 60,
+   "past": 59,
    "id": "602115220",
    "name": "LEMONADE",
    "artists": [
@@ -547,114 +547,15 @@
   },
   {
    "rank": 60,
-   "past": 48,
-   "id": "600299706",
-   "name": "타임캡슐",
+   "past": 56,
+   "id": "38733032",
+   "name": "어제보다 슬픈 오늘",
    "artists": [
-    "다비치"
+    "우디 (Woody)"
    ]
   },
   {
    "rank": 61,
-   "past": 69,
-   "id": "39765727",
-   "name": "순간을 영원처럼",
-   "artists": [
-    "임영웅"
-   ]
-  },
-  {
-   "rank": 62,
-   "past": 55,
-   "id": "37473973",
-   "name": "Popcorn",
-   "artists": [
-    "도경수(D.O.)"
-   ]
-  },
-  {
-   "rank": 63,
-   "past": 65,
-   "id": "33411344",
-   "name": "봄 내음보다 너를",
-   "artists": [
-    "김나영"
-   ]
-  },
-  {
-   "rank": 64,
-   "past": 66,
-   "id": "600791038",
-   "name": "이 밤을 빌려 말해요",
-   "artists": [
-    "PLAVE"
-   ]
-  },
-  {
-   "rank": 65,
-   "past": 62,
-   "id": "39504779",
-   "name": "0+0",
-   "artists": [
-    "한로로"
-   ]
-  },
-  {
-   "rank": 66,
-   "past": 68,
-   "id": "7979764",
-   "name": "화이트(WHITE) (Feat. 박재범)",
-   "artists": [
-    "다비치"
-   ]
-  },
-  {
-   "rank": 67,
-   "past": 71,
-   "id": "603712833",
-   "name": "Finest Thing",
-   "artists": [
-    "RESCENE (리센느)"
-   ]
-  },
-  {
-   "rank": 68,
-   "past": 70,
-   "id": "37228861",
-   "name": "천상연",
-   "artists": [
-    "이창섭"
-   ]
-  },
-  {
-   "rank": 69,
-   "past": 67,
-   "id": "32995675",
-   "name": "Christmas Without You",
-   "artists": [
-    "Ava Max"
-   ]
-  },
-  {
-   "rank": 70,
-   "past": 73,
-   "id": "36617841",
-   "name": "Seven (feat. Latto) - Clean Ver.",
-   "artists": [
-    "정국"
-   ]
-  },
-  {
-   "rank": 71,
-   "past": 61,
-   "id": "32158103",
-   "name": "Like It's Christmas",
-   "artists": [
-    "Jonas Brothers"
-   ]
-  },
-  {
-   "rank": 72,
    "past": 72,
    "id": "30244931",
    "name": "봄날",
@@ -663,35 +564,53 @@
    ]
   },
   {
-   "rank": 73,
-   "past": 57,
-   "id": "106817711",
-   "name": "Rockin' Around The Christmas Tree",
+   "rank": 62,
+   "past": 69,
+   "id": "32995675",
+   "name": "Christmas Without You",
    "artists": [
-    "Brenda Lee"
+    "Ava Max"
    ]
   },
   {
-   "rank": 74,
-   "past": 77,
-   "id": "36699489",
-   "name": "그대만 있다면 (여름날 우리 X 너드커넥션 (Nerd Connection))",
+   "rank": 63,
+   "past": 55,
+   "id": "601719416",
+   "name": "기쁨, 슬픔, 아름다운 마음",
    "artists": [
-    "너드커넥션 (Nerd Connection)"
+    "AKMU (악뮤)"
    ]
   },
   {
-   "rank": 75,
-   "past": 74,
-   "id": "30962526",
-   "name": "모든 날, 모든 순간 (Every day, Every Moment)",
+   "rank": 64,
+   "past": 66,
+   "id": "7979764",
+   "name": "화이트(WHITE) (Feat. 박재범)",
    "artists": [
-    "폴킴"
+    "다비치"
    ]
   },
   {
-   "rank": 76,
-   "past": 75,
+   "rank": 65,
+   "past": 63,
+   "id": "33411344",
+   "name": "봄 내음보다 너를",
+   "artists": [
+    "김나영"
+   ]
+  },
+  {
+   "rank": 66,
+   "past": 54,
+   "id": "601332163",
+   "name": "RUDE!",
+   "artists": [
+    "Hearts2Hearts (하츠투하츠)"
+   ]
+  },
+  {
+   "rank": 67,
+   "past": 76,
    "id": "32872978",
    "name": "Dynamite",
    "artists": [
@@ -699,25 +618,34 @@
    ]
   },
   {
-   "rank": 77,
-   "past": 76,
-   "id": "38429074",
-   "name": "모르시나요(PROD.로코베리)",
+   "rank": 68,
+   "past": 68,
+   "id": "37228861",
+   "name": "천상연",
    "artists": [
-    "조째즈"
+    "이창섭"
    ]
   },
   {
-   "rank": 78,
-   "past": 78,
-   "id": "602839323",
-   "name": "BiiiG",
+   "rank": 69,
+   "past": 65,
+   "id": "39504779",
+   "name": "0+0",
    "artists": [
-    "BIGBANG (빅뱅)"
+    "한로로"
    ]
   },
   {
-   "rank": 79,
+   "rank": 70,
+   "past": 62,
+   "id": "37473973",
+   "name": "Popcorn",
+   "artists": [
+    "도경수(D.O.)"
+   ]
+  },
+  {
+   "rank": 71,
    "past": 79,
    "id": "603712836",
    "name": "MEME",
@@ -726,8 +654,26 @@
    ]
   },
   {
-   "rank": 80,
-   "past": 81,
+   "rank": 72,
+   "past": 60,
+   "id": "600299706",
+   "name": "타임캡슐",
+   "artists": [
+    "다비치"
+   ]
+  },
+  {
+   "rank": 73,
+   "past": 52,
+   "id": "38242510",
+   "name": "HOME SWEET HOME (feat. 태양, 대성)",
+   "artists": [
+    "G-DRAGON"
+   ]
+  },
+  {
+   "rank": 74,
+   "past": 80,
    "id": "601555642",
    "name": "SWIM",
    "artists": [
@@ -735,8 +681,17 @@
    ]
   },
   {
-   "rank": 81,
-   "past": 87,
+   "rank": 75,
+   "past": 75,
+   "id": "30962526",
+   "name": "모든 날, 모든 순간 (Every day, Every Moment)",
+   "artists": [
+    "폴킴"
+   ]
+  },
+  {
+   "rank": 76,
+   "past": 81,
    "id": "602951447",
    "name": "부디 행복해질 것",
    "artists": [
@@ -744,7 +699,61 @@
    ]
   },
   {
+   "rank": 77,
+   "past": 74,
+   "id": "36699489",
+   "name": "그대만 있다면 (여름날 우리 X 너드커넥션 (Nerd Connection))",
+   "artists": [
+    "너드커넥션 (Nerd Connection)"
+   ]
+  },
+  {
+   "rank": 78,
+   "past": 71,
+   "id": "32158103",
+   "name": "Like It's Christmas",
+   "artists": [
+    "Jonas Brothers"
+   ]
+  },
+  {
+   "rank": 79,
+   "past": 77,
+   "id": "38429074",
+   "name": "모르시나요(PROD.로코베리)",
+   "artists": [
+    "조째즈"
+   ]
+  },
+  {
+   "rank": 80,
+   "past": 73,
+   "id": "106817711",
+   "name": "Rockin' Around The Christmas Tree",
+   "artists": [
+    "Brenda Lee"
+   ]
+  },
+  {
+   "rank": 81,
+   "past": 84,
+   "id": "603712837",
+   "name": "Dragon",
+   "artists": [
+    "RESCENE (리센느)"
+   ]
+  },
+  {
    "rank": 82,
+   "past": 78,
+   "id": "602839323",
+   "name": "BiiiG",
+   "artists": [
+    "BIGBANG (빅뱅)"
+   ]
+  },
+  {
+   "rank": 83,
    "past": 82,
    "id": "39307948",
    "name": "멸종위기사랑",
@@ -753,8 +762,44 @@
    ]
   },
   {
-   "rank": 83,
-   "past": 80,
+   "rank": 84,
+   "past": 87,
+   "id": "38300904",
+   "name": "toxic till the end",
+   "artists": [
+    "로제 (ROSÉ)"
+   ]
+  },
+  {
+   "rank": 85,
+   "past": 86,
+   "id": "37390939",
+   "name": "소나기",
+   "artists": [
+    "이클립스 (ECLIPSE)"
+   ]
+  },
+  {
+   "rank": 86,
+   "past": 100,
+   "id": "602951444",
+   "name": "모이세",
+   "artists": [
+    "임영웅"
+   ]
+  },
+  {
+   "rank": 87,
+   "past": 101,
+   "id": "602951445",
+   "name": "Baila",
+   "artists": [
+    "임영웅"
+   ]
+  },
+  {
+   "rank": 88,
+   "past": 83,
    "id": "601719413",
    "name": "소문의 낙원",
    "artists": [
@@ -762,16 +807,7 @@
    ]
   },
   {
-   "rank": 84,
-   "past": 89,
-   "id": "603712837",
-   "name": "Dragon",
-   "artists": [
-    "RESCENE (리센느)"
-   ]
-  },
-  {
-   "rank": 85,
+   "rank": 89,
    "past": 85,
    "id": "31666417",
    "name": "주저하는 연인들을 위해",
@@ -780,44 +816,8 @@
    ]
   },
   {
-   "rank": 86,
-   "past": 83,
-   "id": "37390939",
-   "name": "소나기",
-   "artists": [
-    "이클립스 (ECLIPSE)"
-   ]
-  },
-  {
-   "rank": 87,
-   "past": 84,
-   "id": "38300904",
-   "name": "toxic till the end",
-   "artists": [
-    "로제 (ROSÉ)"
-   ]
-  },
-  {
-   "rank": 88,
-   "past": 86,
-   "id": "38071559",
-   "name": "청춘만화",
-   "artists": [
-    "이무진"
-   ]
-  },
-  {
-   "rank": 89,
-   "past": 99,
-   "id": "601237102",
-   "name": "BANG BANG",
-   "artists": [
-    "IVE (아이브)"
-   ]
-  },
-  {
    "rank": 90,
-   "past": 94,
+   "past": 90,
    "id": "603339939",
    "name": "Star Trace",
    "artists": [
@@ -826,7 +826,43 @@
   },
   {
    "rank": 91,
-   "past": 101,
+   "past": 104,
+   "id": "603813508",
+   "name": "REBELS",
+   "artists": [
+    "이세계아이돌 (ISEGYE IDOL)"
+   ]
+  },
+  {
+   "rank": 92,
+   "past": 110,
+   "id": "602951449",
+   "name": "모래 알갱이 RE",
+   "artists": [
+    "임영웅"
+   ]
+  },
+  {
+   "rank": 93,
+   "past": 88,
+   "id": "38071559",
+   "name": "청춘만화",
+   "artists": [
+    "이무진"
+   ]
+  },
+  {
+   "rank": 94,
+   "past": 106,
+   "id": "602951452",
+   "name": "살아온 우리에게",
+   "artists": [
+    "임영웅"
+   ]
+  },
+  {
+   "rank": 95,
+   "past": 91,
    "id": "30877002",
    "name": "눈사람",
    "artists": [
@@ -834,16 +870,25 @@
    ]
   },
   {
-   "rank": 92,
-   "past": 96,
-   "id": "31927275",
-   "name": "한 페이지가 될 수 있게",
+   "rank": 96,
+   "past": 112,
+   "id": "602951451",
+   "name": "A Bientot RE",
    "artists": [
-    "DAY6 (데이식스)"
+    "임영웅"
    ]
   },
   {
-   "rank": 93,
+   "rank": 97,
+   "past": 113,
+   "id": "602951453",
+   "name": "New York",
+   "artists": [
+    "임영웅"
+   ]
+  },
+  {
+   "rank": 98,
    "past": 93,
    "id": "601013499",
    "name": "404 (New Era)",
@@ -852,66 +897,21 @@
    ]
   },
   {
-   "rank": 94,
-   "past": 95,
-   "id": "33241003",
-   "name": "그대 작은 나의 세상이 되어",
-   "artists": [
-    "카더가든"
-   ]
-  },
-  {
-   "rank": 95,
-   "past": 90,
-   "id": "7963662",
-   "name": "Dear Santa",
-   "artists": [
-    "소녀시대-태티서 (Girls' Generation-TTS)"
-   ]
-  },
-  {
-   "rank": 96,
-   "past": 92,
-   "id": "37140709",
-   "name": "첫 만남은 계획대로 되지 않아",
-   "artists": [
-    "TWS (투어스)"
-   ]
-  },
-  {
-   "rank": 97,
-   "past": 111,
-   "id": "34369413",
-   "name": "매일 크리스마스 (Everyday Christmas)",
-   "artists": [
-    "다비치"
-   ]
-  },
-  {
-   "rank": 98,
-   "past": 109,
-   "id": "31346718",
-   "name": "Bring Me Love",
-   "artists": [
-    "John Legend"
-   ]
-  },
-  {
    "rank": 99,
-   "past": 105,
-   "id": "38123332",
-   "name": "Whiplash",
+   "past": 118,
+   "id": "602951448",
+   "name": "미워요 RE",
    "artists": [
-    "aespa"
+    "임영웅"
    ]
   },
   {
    "rank": 100,
-   "past": 116,
-   "id": "602951444",
-   "name": "모이세",
+   "past": 89,
+   "id": "601237102",
+   "name": "BANG BANG",
    "artists": [
-    "임영웅"
+    "IVE (아이브)"
    ]
   }
  ]
