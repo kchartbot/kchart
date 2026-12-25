@@ -1,0 +1,605 @@
+{
+ "time": "20261225-1500",
+ "rows": [
+  {
+   "rank": 1,
+   "previous": 1,
+   "name": "체포하겠어",
+   "artists": "아일릿(ILLIT)"
+  },
+  {
+   "rank": 2,
+   "previous": 2,
+   "name": "NEON",
+   "artists": "A2O"
+  },
+  {
+   "rank": 3,
+   "previous": 3,
+   "name": "With",
+   "artists": "RESCENE (리센느)"
+  },
+  {
+   "rank": 4,
+   "previous": 4,
+   "name": "Love is Blind (Feat. Jung Kook of BTS)",
+   "artists": "코드 쿤스트 (CODE KUNST)"
+  },
+  {
+   "rank": 5,
+   "previous": 5,
+   "name": "백화요란 (Inside Out)",
+   "artists": "RESCENE (리센느)"
+  },
+  {
+   "rank": 6,
+   "previous": 6,
+   "name": "Looks Can Kill",
+   "artists": "IVE (아이브)"
+  },
+  {
+   "rank": 7,
+   "previous": 7,
+   "name": "기립 (GiiiRIP)",
+   "artists": "BIGBANG (빅뱅)"
+  },
+  {
+   "rank": 8,
+   "previous": 8,
+   "name": "삐그덕 (Feat. 아이유)",
+   "artists": "Crush"
+  },
+  {
+   "rank": 9,
+   "previous": 9,
+   "name": "Finest Thing",
+   "artists": "RESCENE (리센느)"
+  },
+  {
+   "rank": 10,
+   "previous": 10,
+   "name": "MEME",
+   "artists": "RESCENE (리센느)"
+  },
+  {
+   "rank": 11,
+   "previous": 11,
+   "name": "Dragon",
+   "artists": "RESCENE (리센느)"
+  },
+  {
+   "rank": 12,
+   "previous": 12,
+   "name": "Star Trace",
+   "artists": "PLAVE"
+  },
+  {
+   "rank": 13,
+   "previous": 13,
+   "name": "CRASH",
+   "artists": "ALLDAY PROJECT"
+  },
+  {
+   "rank": 14,
+   "previous": 14,
+   "name": "Angel Bite",
+   "artists": "투모로우바이투게더"
+  },
+  {
+   "rank": 15,
+   "previous": 15,
+   "name": "REBELS",
+   "artists": "이세계아이돌 (ISEGYE IDOL)"
+  },
+  {
+   "rank": 16,
+   "previous": 16,
+   "name": "사쿠란보",
+   "artists": "YENA (최예나)"
+  },
+  {
+   "rank": 17,
+   "previous": 18,
+   "name": "Lowkey",
+   "artists": "PLAVE"
+  },
+  {
+   "rank": 18,
+   "previous": 17,
+   "name": "날 위한 이별",
+   "artists": "미나미 of RESCENE"
+  },
+  {
+   "rank": 19,
+   "previous": 19,
+   "name": "푸른 하늘에 단비",
+   "artists": "PLAVE"
+  },
+  {
+   "rank": 20,
+   "previous": 21,
+   "name": "The Answer Is Yes",
+   "artists": "PLAVE"
+  },
+  {
+   "rank": 21,
+   "previous": 22,
+   "name": "꾼",
+   "artists": "PLAVE"
+  },
+  {
+   "rank": 22,
+   "previous": 23,
+   "name": "Rewind",
+   "artists": "PLAVE"
+  },
+  {
+   "rank": 23,
+   "previous": 20,
+   "name": "손님",
+   "artists": "AKMU (악뮤)"
+  },
+  {
+   "rank": 24,
+   "previous": 24,
+   "name": "Drip",
+   "artists": "ATEEZ(에이티즈)"
+  },
+  {
+   "rank": 25,
+   "previous": 27,
+   "name": "Prankstar (Feat. DPR IAN)",
+   "artists": "코드 쿤스트 (CODE KUNST)"
+  },
+  {
+   "rank": 26,
+   "previous": 26,
+   "name": "연애세포 (恋愛細胞)",
+   "artists": "이세계아이돌 (ISEGYE IDOL)"
+  },
+  {
+   "rank": 27,
+   "previous": 29,
+   "name": "BACK 2 THE FUTURE",
+   "artists": "이세계아이돌 (ISEGYE IDOL)"
+  },
+  {
+   "rank": 28,
+   "previous": 28,
+   "name": "ANTI-HERO",
+   "artists": "이세계아이돌 (ISEGYE IDOL)"
+  },
+  {
+   "rank": 29,
+   "previous": 30,
+   "name": "Dream Residue",
+   "artists": "이세계아이돌 (ISEGYE IDOL)"
+  },
+  {
+   "rank": 30,
+   "previous": 31,
+   "name": "고양이가 세상을 구한다!",
+   "artists": "고세구"
+  },
+  {
+   "rank": 31,
+   "previous": 33,
+   "name": "긴 소원 (Birthday Wish)",
+   "artists": "NMIXX"
+  },
+  {
+   "rank": 32,
+   "previous": 34,
+   "name": "내 이름을 불러줘",
+   "artists": "TWS (투어스)"
+  },
+  {
+   "rank": 33,
+   "previous": 32,
+   "name": "Sweet Dreams",
+   "artists": "투모로우바이투게더"
+  },
+  {
+   "rank": 34,
+   "previous": 35,
+   "name": "Star Trace (Afro Remix by IMLAY)",
+   "artists": "PLAVE"
+  },
+  {
+   "rank": 35,
+   "previous": 36,
+   "name": "Star Trace (Future House Remix by jeonghyeon)",
+   "artists": "PLAVE"
+  },
+  {
+   "rank": 36,
+   "previous": 40,
+   "name": "Magic (From \"헥스: 마녀왕국\"/Korean Single Version)",
+   "artists": "RESCENE (리센느)"
+  },
+  {
+   "rank": 37,
+   "previous": 39,
+   "name": "Sink! (Feat. WOODZ)",
+   "artists": "코드 쿤스트 (CODE KUNST)"
+  },
+  {
+   "rank": 38,
+   "previous": 37,
+   "name": "Insomnia",
+   "artists": "RIIZE"
+  },
+  {
+   "rank": 39,
+   "previous": 41,
+   "name": "삐에로는 우릴 보고 웃지",
+   "artists": "미나미 of RESCENE"
+  },
+  {
+   "rank": 40,
+   "previous": 43,
+   "name": "ZOOM",
+   "artists": "하데스(HADES)"
+  },
+  {
+   "rank": 41,
+   "previous": 42,
+   "name": "Unspecial",
+   "artists": "태연 (TAEYEON)"
+  },
+  {
+   "rank": 42,
+   "previous": 47,
+   "name": "겨울나기",
+   "artists": "엠씨더맥스 (M.C the MAX)"
+  },
+  {
+   "rank": 43,
+   "previous": 49,
+   "name": "널",
+   "artists": "이소라"
+  },
+  {
+   "rank": 44,
+   "previous": 25,
+   "name": "뽈래 (feat. Sik-K, Jvcki Wai)",
+   "artists": "양홍원"
+  },
+  {
+   "rank": 45,
+   "previous": 46,
+   "name": "The End Of The World (From “어벤져스: 둠스데이”)",
+   "artists": "SIENNA SPIRO"
+  },
+  {
+   "rank": 46,
+   "previous": 50,
+   "name": "ABC",
+   "artists": "하데스(HADES)"
+  },
+  {
+   "rank": 47,
+   "previous": 48,
+   "name": "I SPY",
+   "artists": "NCT WISH"
+  },
+  {
+   "rank": 48,
+   "previous": 54,
+   "name": "Lovesick",
+   "artists": "채령 (ITZY)"
+  },
+  {
+   "rank": 49,
+   "previous": 51,
+   "name": "서툰 이별을 하려해",
+   "artists": "전상근"
+  },
+  {
+   "rank": 50,
+   "previous": 52,
+   "name": "Christmas Tree",
+   "artists": "츄 (CHUU)"
+  },
+  {
+   "rank": 51,
+   "previous": 45,
+   "name": "미장센",
+   "artists": "에픽하이 (EPIK HIGH)"
+  },
+  {
+   "rank": 52,
+   "previous": 55,
+   "name": "Love Again (feat. 제나 of RESCENE)",
+   "artists": "한해"
+  },
+  {
+   "rank": 53,
+   "previous": 56,
+   "name": "크게 울어라",
+   "artists": "로이킴"
+  },
+  {
+   "rank": 54,
+   "previous": 53,
+   "name": "사랑이 눈에 보이는 것보다 가까이 있음",
+   "artists": "성시경"
+  },
+  {
+   "rank": 55,
+   "previous": 58,
+   "name": "Darling",
+   "artists": "도경수(D.O.)"
+  },
+  {
+   "rank": 56,
+   "previous": 57,
+   "name": "UP",
+   "artists": "ATEEZ(에이티즈)"
+  },
+  {
+   "rank": 57,
+   "previous": 38,
+   "name": "넘버파이브 (feat. BIG 9ULPO, Leellamarz)",
+   "artists": "양홍원"
+  },
+  {
+   "rank": 58,
+   "previous": 60,
+   "name": "지금까지와는 다른 무언가가 필요해 (Storm is...)",
+   "artists": "투모로우바이투게더"
+  },
+  {
+   "rank": 59,
+   "previous": 59,
+   "name": "Christmas Wonderland",
+   "artists": "Ava Max"
+  },
+  {
+   "rank": 60,
+   "previous": 61,
+   "name": "Boogie Woogie",
+   "artists": "NCT DREAM"
+  },
+  {
+   "rank": 61,
+   "previous": 69,
+   "name": "Waste My Time",
+   "artists": "Marc Atlas"
+  },
+  {
+   "rank": 62,
+   "previous": 63,
+   "name": "Higher Love",
+   "artists": "투모로우바이투게더"
+  },
+  {
+   "rank": 63,
+   "previous": 62,
+   "name": "NO F**KERY (Feat. 양홍원, 아라흔)",
+   "artists": "식케이 (Sik-K)"
+  },
+  {
+   "rank": 64,
+   "previous": 71,
+   "name": "ICONIC HEART (Korean Ver.)",
+   "artists": "Hearts2Hearts (하츠투하츠)"
+  },
+  {
+   "rank": 65,
+   "previous": 67,
+   "name": "Greedy",
+   "artists": "KISS OF LIFE"
+  },
+  {
+   "rank": 66,
+   "previous": 44,
+   "name": "take me home (4 christmas)",
+   "artists": "Olivia Rodrigo"
+  },
+  {
+   "rank": 67,
+   "previous": 64,
+   "name": "Eyes (Feat. Crush)",
+   "artists": "코드 쿤스트 (CODE KUNST)"
+  },
+  {
+   "rank": 68,
+   "previous": 66,
+   "name": "Touch the Sky",
+   "artists": "투모로우바이투게더"
+  },
+  {
+   "rank": 69,
+   "previous": 65,
+   "name": "Sweetest Escape",
+   "artists": "투모로우바이투게더"
+  },
+  {
+   "rank": 70,
+   "previous": 68,
+   "name": "Hate It or Love It",
+   "artists": "투모로우바이투게더"
+  },
+  {
+   "rank": 71,
+   "previous": 73,
+   "name": "계절의 끝",
+   "artists": "박재정"
+  },
+  {
+   "rank": 72,
+   "previous": 78,
+   "name": "잔불 (Still)",
+   "artists": "엔플라잉 (N.Flying)"
+  },
+  {
+   "rank": 73,
+   "previous": 72,
+   "name": "IWALY (사랑으로 남길)",
+   "artists": "izna (이즈나)"
+  },
+  {
+   "rank": 74,
+   "previous": 77,
+   "name": "그대 꼭 행복해요",
+   "artists": "로이킴"
+  },
+  {
+   "rank": 75,
+   "previous": 70,
+   "name": "ADDICTED",
+   "artists": "지수 (JISOO)"
+  },
+  {
+   "rank": 76,
+   "previous": 76,
+   "name": "Come into my world!",
+   "artists": "WOODZ"
+  },
+  {
+   "rank": 77,
+   "previous": 74,
+   "name": "팅팅 (TiNG TiNG)",
+   "artists": "언차일드 (UNCHILD)"
+  },
+  {
+   "rank": 78,
+   "previous": 80,
+   "name": "크리스마스 레시피 (Christmas Recipe)",
+   "artists": "박초롱 (에이핑크)"
+  },
+  {
+   "rank": 79,
+   "previous": 79,
+   "name": "Santa Baby",
+   "artists": "aespa"
+  },
+  {
+   "rank": 80,
+   "previous": 83,
+   "name": "그때의 나",
+   "artists": "나얼"
+  },
+  {
+   "rank": 81,
+   "previous": 82,
+   "name": "Spending My Christmas With You",
+   "artists": "Cynthia Erivo"
+  },
+  {
+   "rank": 82,
+   "previous": 86,
+   "name": "I Want You",
+   "artists": "엔하이픈 (ENHYPEN)"
+  },
+  {
+   "rank": 83,
+   "previous": 81,
+   "name": "오로라",
+   "artists": "먼데이 키즈"
+  },
+  {
+   "rank": 84,
+   "previous": 84,
+   "name": "Kaylee (Feat. DIMO REX)",
+   "artists": "코드 쿤스트 (CODE KUNST)"
+  },
+  {
+   "rank": 85,
+   "previous": 88,
+   "name": "미야",
+   "artists": "장한별"
+  },
+  {
+   "rank": 86,
+   "previous": 87,
+   "name": "밤무대",
+   "artists": "이무진"
+  },
+  {
+   "rank": 87,
+   "previous": 94,
+   "name": "Home (Feat. Young K (DAY6))",
+   "artists": "코드 쿤스트 (CODE KUNST)"
+  },
+  {
+   "rank": 88,
+   "previous": 75,
+   "name": "It’s Beginning to Look a Lot Like Christmas",
+   "artists": "Jamie Miller"
+  },
+  {
+   "rank": 89,
+   "previous": 91,
+   "name": "OK OK OK (Feat. ZICO)",
+   "artists": "식케이 (Sik-K)"
+  },
+  {
+   "rank": 90,
+   "previous": 90,
+   "name": "My Wish",
+   "artists": "도경수(D.O.)"
+  },
+  {
+   "rank": 91,
+   "previous": 89,
+   "name": "Angel Number 999 (Feat. 김민하)",
+   "artists": "코드 쿤스트 (CODE KUNST)"
+  },
+  {
+   "rank": 92,
+   "previous": 85,
+   "name": "티니즈송",
+   "artists": "캐치! 티니핑"
+  },
+  {
+   "rank": 93,
+   "previous": 93,
+   "name": "파스텔",
+   "artists": "이무진"
+  },
+  {
+   "rank": 94,
+   "previous": 97,
+   "name": "잘자 (Feat. ASH ISLAND)",
+   "artists": "BE'O (비오)"
+  },
+  {
+   "rank": 95,
+   "previous": 98,
+   "name": "당신뿐입니다",
+   "artists": "김용빈"
+  },
+  {
+   "rank": 96,
+   "previous": null,
+   "name": "하모니",
+   "artists": "박예승"
+  },
+  {
+   "rank": 97,
+   "previous": 95,
+   "name": "꿈결 (Like A Dream)",
+   "artists": "NCT WISH"
+  },
+  {
+   "rank": 98,
+   "previous": 92,
+   "name": "나를 잊지 마요",
+   "artists": "소수빈"
+  },
+  {
+   "rank": 99,
+   "previous": 100,
+   "name": "귀가",
+   "artists": "엠씨더맥스 (M.C the MAX)"
+  },
+  {
+   "rank": 100,
+   "previous": null,
+   "name": "이 밤의 부르스",
+   "artists": "박지현"
+  }
+ ]
+}
